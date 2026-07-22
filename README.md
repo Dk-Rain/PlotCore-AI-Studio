@@ -5,30 +5,81 @@
 
 PlotCore Studio is an end-to-end AI animation production workspace that brings story ideation, character and voice development, world building, scripting, scene planning, storyboarding, quality review, rendering, export, publishing, and analytics into one unified interface.
 
+At the heart of the platform is **PABU** — PlotCore's intelligent Creative Director and Production Assistant — who oversees every stage of every project from first idea to final published animation.
+
+---
+
+## Meet PABU — Your AI Creative Director
+
+PABU (**P**lotCore **A**I **B**rand-**U**nified Director) is the intelligent creative director and production assistant at the heart of PlotCore Studio. It collaborates with creators throughout the entire production lifecycle — from the first spark of an idea to the final published animation.
+
+Rather than simply responding to prompts, PABU thinks like an experienced creative director. It asks insightful questions, challenges weak ideas, suggests stronger creative choices, and coordinates every stage of production to help transform concepts into compelling visual stories.
+
+### What PABU Does
+
+| Role | How PABU helps |
+| --- | --- |
+| **Story Development** | Generates story concepts, refines premises, identifies plot holes, and ensures narrative coherence across all scenes |
+| **Character Direction** | Builds character personalities, enforces visual and voice consistency, and maintains relationship dynamics scene-to-scene |
+| **Scene & Cinematography** | Suggests camera angles, lighting moods, transitions, and shot composition matched to each scene's emotional beat |
+| **Production Management** | Runs the full quality review pipeline — visual consistency, lip sync, voice adherence, environment assignment, plot continuity |
+| **Animation Generation** | Coordinates the render pipeline, dispatches generation jobs, and flags issues before a single frame is produced |
+| **Creative Refinement** | Reviews the completed project, scores it 0–100, categorises errors and warnings, and auto-fixes common issues with one click |
+
+### How PABU Thinks
+
+PABU does not wait to be asked. It proactively:
+
+- Challenges story choices that weaken the narrative
+- Surfaces continuity errors before they reach the render queue
+- Proposes creative alternatives when a scene feels underdeveloped
+- Remembers every character, world, and scene decision made in the project
+- Adapts its guidance to the creator's experience level and production goals
+
+### Who PABU Serves
+
+Whether you are an individual creator, a studio team, an educator, or a marketing team, PABU functions as your dedicated creative partner — ensuring every project maintains quality, consistency, and artistic vision from concept to completion.
+
+### PABU in the Interface
+
+PABU is always present as a **global floating assistant** (bottom-right of every studio page). Click the PABU button to open a terminal-style chat panel with:
+
+- Route-aware quick actions (different suggestions on each studio page)
+- Full project context injected automatically with every message
+- Capability pills for Scenes, Characters, Script, Generate, and Analytics
+- Opt-in **PABU Live** — voice conversation with real-time speech recognition and optional screen context
+
 ---
 
 ## Screenshots
 
 ### Dashboard
-![Dashboard — PlotCore Studio home with workflow steps and project library](public/screenshots/dashboard.png)
+
+![Dashboard — PlotCore Studio home with workflow steps and project library](public/screenshots/dashboard%20screenshot.jpeg)
 
 ### Story Ideas Lab
-![Story Ideas — AI-generated concept browser with genre filters](public/screenshots/story-ideas.png)
+
+![Story Ideas — AI-generated concept browser with genre filters](public/screenshots/story%20idea%20features%20screenshot.jpeg)
 
 ### Voices
-![Voices — AI voice profiles with pitch, speed, and emotion controls](public/screenshots/voices.png)
+
+![Voices — AI voice profiles with pitch, speed, and emotion controls](public/screenshots/voice%20screenshot.jpeg)
 
 ### Analytics & Audience
-![Analytics — views, downloads, shares, and viewer funnel over time](public/screenshots/analytics.png)
+
+![Analytics — views, downloads, shares, and viewer funnel over time](public/screenshots/analysis%20screenshot.jpeg)
 
 ### Plan & Billing
-![Plan & Billing — Starter, Creator, and Studio subscription tiers](public/screenshots/plan-billing.png)
+
+![Plan & Billing — Starter, Creator, and Studio subscription tiers](public/screenshots/payment%20bill%20screenshot.jpeg)
 
 ### Profile Settings
-![Profile — display name, email, bio, and studio name editor](public/screenshots/settings-profile.png)
+
+![Profile — display name, email, bio, and studio name editor](public/screenshots/settings_profile%20screenshot.jpeg)
 
 ### Notification Settings
-![Notifications — per-event alert toggles for render, PABU, export, and digest](public/screenshots/settings-notifications.png)
+
+![Notifications — per-event alert toggles for render, PABU, export, and digest](public/screenshots/notification%20screenshot.jpeg)
 
 ---
 
@@ -47,7 +98,7 @@ The current AI animation landscape is deeply fragmented. Writers use ChatGPT for
 
 PlotCore Studio unifies the entire animation production pipeline into a single guided 7-step workspace:
 
-```
+```text
 Characters → Voices → Worlds → Script → Scenes → Review → Generate
 ```
 
@@ -56,7 +107,7 @@ Each step feeds into the next through a shared **Story Memory Engine** that trac
 Key capabilities:
 
 | Module | What it does |
-|---|---|
+| --- | --- |
 | Character Studio | Create characters with AI-generated portraits, consistency IDs, and personality matrices |
 | Voice Studio | Assign from 50+ AI voices or transform uploaded audio (pitch, age, personality) |
 | World Builder | Define environments, lighting, and camera styles reused across scenes |
@@ -85,7 +136,7 @@ Inconsistencies are flagged automatically for review.
 
 PABU (**P**lotCore **A**I **B**rand-**U**nified Director) is the automated quality review engine. It runs six parallel analysis passes before any render job is dispatched:
 
-```
+```text
 Project Data
      │
      ├── Visual Consistency Checker   — character appearance across scenes
@@ -102,7 +153,7 @@ Quality score: `(passedChecks / totalChecks) × 100`
 
 A standalone Python 3.11 / FastAPI service (`backend/pabu-ai/`) handles all real AI inference. The Next.js frontend calls it at `NEXT_PUBLIC_PABU_API` (default `http://localhost:8000`).
 
-```
+```text
 PabuLive (Next.js)
        │  POST /chat  |  POST /chat/image  |  POST /review
        ▼
@@ -123,7 +174,7 @@ PABU can be fine-tuned on custom animation project data using **LoRA (Low-Rank A
 
 ### Production AI Pipeline
 
-```
+```text
 Scene description
       │
       ▼
@@ -224,7 +275,7 @@ npm run lint     # ESLint
 ## Stack
 
 | Layer | Technology |
-|---|---|
+| --- | --- |
 | Framework | Next.js 16.2.10 (App Router + Turbopack) |
 | UI | React 19.2.4, Radix UI, Framer Motion |
 | Language | TypeScript 5+ |
@@ -245,5 +296,3 @@ Full documentation lives in [`documentation/README.md`](documentation/README.md)
 ---
 
 © 2026 PlotCore AI · Built for IBM Hackathon
-# PlotCore-Studio
-# PlotCore-Studio
