@@ -9,6 +9,12 @@ At the heart of the platform is **PABU** — PlotCore's intelligent Creative Dir
 
 ---
 
+## Demo Video
+
+See how users can use PlotCore Studio in the [interactive product demo](https://embed.app.guidde.com/playbooks/iBWp6obLNLgv9qKvveh8S3?mode=videoOnly).
+
+---
+
 ## Meet PABU — Your AI Creative Director
 
 PABU (**P**lotCore **A**I **B**rand-**U**nified Director) is the intelligent creative director and production assistant at the heart of PlotCore Studio. It collaborates with creators throughout the entire production lifecycle — from the first spark of an idea to the final published animation.
